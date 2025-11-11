@@ -84,7 +84,5 @@ Notes
 
 -   The code assumes field maps and constants consistent with the UCNτ
     experimental setup.
--   Ensure all GSL headers are linked correctly in the makefile (e.g.,
-    -lgsl -lgslcblas -lm).
 -   For debugging, compile with make DEBUG=1 if supported in your
     makefile.
