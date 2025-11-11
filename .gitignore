@@ -1,0 +1,5 @@
+out/
+*.sbatch
+*.out
+in/
+bin/.gitignore
