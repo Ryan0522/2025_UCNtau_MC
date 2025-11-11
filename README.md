@@ -23,13 +23,9 @@ To build the core simulation, install the following packages:
 -   GNU Make
 -   GSL (GNU Scientific Library)
 
-Ubuntu / Debian
+Campus Cluster
 
-    sudo apt install build-essential libgsl-dev
-
-macOS (Homebrew)
-
-    brew install gsl make
+    module load openmpi
 
 Build Instructions
 
